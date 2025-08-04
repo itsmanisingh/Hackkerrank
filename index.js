@@ -1,0 +1,1 @@
+console.log('these is the collection of code to strong basic fundamentals');
